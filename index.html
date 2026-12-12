@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elke Kouba – Ich bringe Sie in Balance. Energetische Begleitung, NUAD und Bewegung in Wien. Termine nach Vereinbarung.">
+  <meta name="theme-color" content="#065da0">
+  <title>Elke Kouba – Ich bringe Sie in Balance</title>
+  <style>
+    :root{--blue:#065da0;--blue2:#99a7cc;--pale:#e1e4f1;--gold:#fcbc00;--gold2:#fade9d;--cream:#fef5e3;--ink:#283746;--muted:#66717d;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);z-index:10;border-bottom:1px solid #e8ebf0}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--blue);font-weight:700;letter-spacing:.04em}
+    .brand img{width:62px;height:62px;object-fit:contain}
+    .brand span{display:block;font-size:12px;letter-spacing:.13em;font-weight:400}
+    nav{display:flex;gap:22px;align-items:center;font-size:14px}
+    nav a{text-decoration:none;color:#34465a} nav a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;border:1px solid var(--blue);transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #065da033}
+    .btn.gold{background:var(--gold);border-color:var(--gold);color:#203247}
+    .hero{background:linear-gradient(115deg,#fef5e3 0%,#fff 58%,#e1e4f1 100%);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:48px;min-height:590px;padding:58px 0}
+    .eyebrow{color:var(--blue);font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+    h1{font-size:clamp(42px,5.3vw,68px);line-height:1.08;letter-spacing:-.04em;color:var(--blue);margin:18px 0}
+    h1 em{font-style:normal;color:#d99b00}
+    .hero p{font-size:18px;max-width:570px;color:#526170}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .hero-photo{position:relative;max-width:480px;margin:auto}
+    .hero-photo:before{content:"";position:absolute;inset:8% -7% -7% 9%;background:var(--gold2);border-radius:48% 52% 42% 58%;transform:rotate(-7deg)}
+    .hero-photo img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:48% 52% 42% 58%;box-shadow:0 22px 55px #183e6026}
+    section{padding:88px 0}
+    .section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+    h2{font-size:clamp(30px,4vw,43px);line-height:1.15;color:var(--blue);margin:0 0 14px}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{border:1px solid #e8ebf0;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 10px 28px #173a5910}
+    .card img{width:100%;height:220px;object-fit:cover}
+    .card-body{padding:24px}
+    .card h3{color:var(--blue);font-size:23px;margin:0 0 10px}
+    .price{color:#946b00;font-weight:700;margin:16px 0 0}
+    .soft{background:#f6f7fb}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:58px;align-items:center}
+    .about-grid img{width:100%;max-height:440px;object-fit:cover;border-radius:22px}
+    .quote{font-size:24px;line-height:1.45;color:var(--blue);font-weight:500;border-left:4px solid var(--gold);padding-left:22px;margin:24px 0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .step{padding:25px;border-radius:18px;background:#fff;border:1px solid #e8ebf0}
+    .step b{display:block;color:var(--blue);font-size:20px;margin-bottom:8px}
+    .price-panel{background:linear-gradient(110deg,var(--blue),#123c68);color:white;border-radius:24px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .price-panel h2{color:#fff;margin:0 0 6px}.price-panel p{margin:0;color:#e3eaf5}
+    .price-tag{font-size:36px;font-weight:700;white-space:nowrap;color:var(--gold)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .contact-box{background:#fff;border:1px solid #e6eaf0;border-radius:20px;padding:28px}
+    .contact-box h3{margin-top:0;color:var(--blue)}
+    .contact-link{display:block;margin:12px 0;color:var(--blue);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+    .notice{font-size:13px;color:#65717d;background:#f7f8fa;padding:14px 16px;border-radius:12px;margin-top:24px}
+    footer{background:#102f50;color:#eaf0f7;padding:34px 0}
+    footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+    footer a{color:#fff}
+    .mobile-cta{display:none}
+    @media(max-width:800px){nav{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:42px 0}.hero-photo{max-width:380px}.cards,.steps{grid-template-columns:1fr}.price-panel{align-items:flex-start;flex-direction:column}.mobile-cta{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:20;gap:8px}.mobile-cta .btn{flex:1;padding:12px 8px;font-size:13px}footer{padding-bottom:90px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#start">
+      <img src="assets/logo.jpg" alt="Elke Kouba Logo">
+      <div>ELKE KOUBA<span>ICH BRINGE SIE IN BALANCE</span></div>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#angebote">Angebote</a><a href="#ueber-mich">Über mich</a><a href="#ablauf">Ablauf</a><a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn" href="#kontakt">Termin anfragen</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Zeit für Ihr Wohlbefinden</div>
+      <h1>Ich bringe Sie<br>in <em>Balance.</em></h1>
+      <p>Energetische Begleitung, NUAD und Bewegung – nehmen Sie sich bewusst Zeit für sich und entdecken Sie Wege zu mehr Ruhe, Beweglichkeit und persönlichem Wohlbefinden.</p>
+      <div class="hero-actions">
+        <a class="btn gold" href="#angebote">Angebote entdecken</a>
+        <a class="btn" href="https://wa.me/436769708283?text=Hallo%20Elke%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20anfragen." target="_blank" rel="noopener">WhatsApp schreiben</a>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="assets/portrait.jpg" alt="Elke Kouba"></div>
+  </div>
+</section>
+
+<section id="angebote">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Meine Angebote</div>
+      <h2>Raum für Balance und Wohlbefinden</h2>
+      <p>Jeder Mensch ist einzigartig. Lernen Sie die unterschiedlichen Möglichkeiten kennen und finden Sie heraus, welches Angebot zu Ihrem Anliegen passt.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img src="assets/energy.jpg" alt="Symbolbild für energetische Begleitung">
+        <div class="card-body">
+          <h3>Energetische Begleitung</h3>
+          <p>Elke beschreibt ihre Arbeit als ganzheitliche, energetische Begleitung. Im Mittelpunkt steht, den Menschen in seiner individuellen Situation wahrzunehmen und einen persönlichen Rahmen für Ruhe und Wohlbefinden zu schaffen.</p>
+          <p class="price">90 € / 60 Minuten</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/nuad.jpg" alt="NUAD-Anwendung">
+        <div class="card-body">
+          <h3>NUAD</h3>
+          <p>Eine körperorientierte Anwendung mit Griff- und Drucktechniken sowie passiven Dehnungen. Die Anwendung findet in einem ruhigen und angenehmen Umfeld statt.</p>
+          <p class="price">90 € / 60 Minuten</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/movement.jpg" alt="Elke bei einer Bewegungsübung am See">
+        <div class="card-body">
+          <h3>Bewegung & Balance</h3>
+          <p>Bewegung und Beweglichkeit als wichtige Bestandteile des Wohlbefindens. Weitere Details zu konkreten Bewegungsangeboten werden nach Abstimmung mit Elke ergänzt.</p>
+          <p class="price">90 € / 60 Minuten</p>
+        </div>
+      </article>
+    </div>
+    <p class="notice">Alle Angebote: 90 € pro 60 Minuten.</p>
+  </div>
+</section>
+
+<section class="soft" id="ueber-mich">
+  <div class="wrap about-grid">
+    <img src="assets/portrait.jpg" alt="Elke Kouba – persönliche Vorstellung">
+    <div>
+      <div class="eyebrow">Über mich</div>
+      <h2>Willkommen – schön, dass Sie da sind.</h2>
+      <p>Ich bin Elke Kouba. Mit meinen Angeboten möchte ich Menschen einen Raum geben, in dem sie innehalten, sich selbst bewusster wahrnehmen und sich Zeit für ihr Wohlbefinden nehmen können.</p>
+      <p>In meiner Arbeit betrachte ich den Menschen ganzheitlich. Mir ist wichtig, auf die individuelle Situation einzugehen und die Begleitung achtsam und persönlich zu gestalten.</p>
+      <div class="quote">„Gönnen Sie sich etwas Gutes und nehmen Sie sich Zeit für sich.“</div>
+      <p>Weitere Informationen zu meinem persönlichen Werdegang und meinen Ausbildungen folgen.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ablauf">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Ihr Weg zu mir</div>
+      <h2>Einfach und persönlich</h2>
+      <p>Der erste Schritt ist eine unverbindliche Terminanfrage. Alles Weitere können wir persönlich besprechen.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><b>01 · Kontakt</b>Schreiben Sie Elke per WhatsApp oder E-Mail und schildern Sie kurz, worum es geht.</div>
+      <div class="step"><b>02 · Termin</b>Gemeinsam wird ein passender Termin vereinbart. Termine finden nach Vereinbarung statt.</div>
+      <div class="step"><b>03 · Zeit für Sie</b>Vor Beginn können offene Fragen und Wünsche persönlich besprochen werden.</div>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <div class="price-panel">
+      <div><h2>Zeit für Ihr Wohlbefinden</h2><p>Alle Anwendungen: 60 Minuten</p></div>
+      <div class="price-tag">90 €</div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Kontakt</div>
+      <h2>Ich freue mich auf Ihre Nachricht.</h2>
+      <p>Termine sind nach Vereinbarung per WhatsApp oder E-Mail möglich.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3>Direkt Kontakt aufnehmen</h3>
+        <a class="contact-link" href="https://wa.me/436769708283?text=Hallo%20Elke%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20anfragen." target="_blank" rel="noopener">WhatsApp: +43 676 970 82 83</a>
+        <a class="contact-link" href="tel:+436769708283">Anrufen: +43 676 970 82 83</a>
+        <a class="contact-link" href="mailto:office@elke-kouba.com?subject=Terminanfrage">E-Mail: office@elke-kouba.com</a>
+      </div>
+      <div class="contact-box">
+        <h3>Praxis in Wien</h3>
+        <p>Linzer Straße 103<br>1140 Wien</p>
+        <p><strong>Termine:</strong> nach Vereinbarung per WhatsApp oder E-Mail.</p>
+        <p class="notice">Die angegebene Praxisadresse ist derzeit vorläufig und muss vor Veröffentlichung von Elke bestätigt werden.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>ELKE KOUBA</strong><br>Ich bringe Sie in Balance</div>
+    <div>© <span id="year"></span> Elke Kouba · <a href="mailto:office@elke-kouba.com">Kontakt</a></div>
+    <div class="legal-links"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="#start">Nach oben ↑</a></div>
+  </div>
+</footer>
+<div class="mobile-cta">
+  <a class="btn gold" href="https://wa.me/436769708283?text=Hallo%20Elke%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20anfragen." target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn" href="mailto:office@elke-kouba.com?subject=Terminanfrage">E-Mail</a>
+</div>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
